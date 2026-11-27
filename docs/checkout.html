@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="robots" content="noindex" />
+    <title>Fernleaf Notes</title>
+    <link rel="stylesheet" href="/guesswork-demo/site.css" />
+    <!-- The one line a customer pastes, from snippet.html. Nothing else here knows about Guesswork. -->
+    
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="/guesswork-demo/">Fernleaf Notes</a>
+      <nav>
+        <a href="/guesswork-demo/">Home</a>
+        <a href="/guesswork-demo/pricing">Pricing</a>
+        <a href="/guesswork-demo/article">Journal</a>
+      </nav>
+    </header>
+    <p class="notice">No snippet yet. Paste the script line from the dashboard into <code>snippet.html</code> and build again.</p>
+    <main>
+  <h1>Checkout</h1>
+  <p class="lead">This stands in for your own checkout page.</p>
+  <div class="receipt">
+    <p class="small">You arrived at the checkout for</p>
+    <p class="plan" id="plan">a plan</p>
+    <p class="small">On a real site this is where the card form would be. Nothing is charged here.</p>
+    <a class="button" id="pay" href="/guesswork-demo/thanks">Pretend to pay</a>
+  </div>
+  <script>
+    // ?plan=pro-monthly names the plan. ?then=thanks-pro picks the page shown after paying.
+    (function () {
+      var params = new URLSearchParams(location.search);
+      var plan = (params.get("plan") || "").replace(/[^a-z0-9-]/gi, "").slice(0, 60);
+      if (plan) document.getElementById("plan").textContent = plan.replace(/-/g, " ");
+      if (params.get("then") === "thanks-pro") document.getElementById("pay").href = "/guesswork-demo/thanks-pro";
+    })();
+  </script>
+</main>
+
+    <footer class="foot">A made-up website for trying a paywall on. Nothing here is for sale.</footer>
+  </body>
+</html>

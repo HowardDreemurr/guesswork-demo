@@ -1,0 +1,19 @@
+<main>
+  <h1>Checkout</h1>
+  <p class="lead">This stands in for your own checkout page.</p>
+  <div class="receipt">
+    <p class="small">You arrived at the checkout for</p>
+    <p class="plan" id="plan">a plan</p>
+    <p class="small">On a real site this is where the card form would be. Nothing is charged here.</p>
+    <a class="button" id="pay" href="{{BASE}}/thanks">Pretend to pay</a>
+  </div>
+  <script>
+    // ?plan=pro-monthly names the plan. ?then=thanks-pro picks the page shown after paying.
+    (function () {
+      var params = new URLSearchParams(location.search);
+      var plan = (params.get("plan") || "").replace(/[^a-z0-9-]/gi, "").slice(0, 60);
+      if (plan) document.getElementById("plan").textContent = plan.replace(/-/g, " ");
+      if (params.get("then") === "thanks-pro") document.getElementById("pay").href = "{{BASE}}/thanks-pro";
+    })();
+  </script>
+</main>
