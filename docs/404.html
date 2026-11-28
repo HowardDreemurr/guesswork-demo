@@ -4,27 +4,86 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="robots" content="noindex" />
-    <title>Fernleaf Notes</title>
+    <title>Fernleaf Notes | A quiet place to think</title>
+    <meta name="description" content="Fernleaf is a calm notes app that opens instantly, finds anything, and stays out of your way." />
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231f5a43'/%3E%3Cpath d='M9 23c0-8 5-13 14-14-1 9-6 14-14 14Zm0 0 8-8' fill='none' stroke='%23f4f1e8' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@600&family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="/guesswork-demo/site.css" />
     <!-- The one line a customer pastes, from snippet.html. Nothing else here knows about Guesswork. -->
     <script async src="https://v1.guesswork.io/s/gw_aabc746cafbf66590839.js"></script>
   </head>
   <body>
+    <div class="strip">
+      <div class="wrap strip-in">
+        <span>Private by default</span>
+        <span class="strip-dot">Works offline</span>
+        <span class="strip-dot">Every device</span>
+        <em>Write it down. Find it later.</em>
+      </div>
+    </div>
     <header class="top">
-      <a class="brand" href="/guesswork-demo/">Fernleaf Notes</a>
-      <nav>
-        <a href="/guesswork-demo/">Home</a>
-        <a href="/guesswork-demo/pricing">Pricing</a>
-        <a href="/guesswork-demo/article">Journal</a>
-      </nav>
+      <div class="wrap top-in">
+        <a class="brand" href="/guesswork-demo/" aria-label="Fernleaf Notes, home">
+          <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" /><path d="M9 23c0-8 5-13 14-14-1 9-6 14-14 14Zm0 0 8-8" /></svg>
+          <span class="brand-text"><strong>Fernleaf</strong><em>Notes</em></span>
+        </a>
+        <nav class="nav" aria-label="Main">
+          <a href="/guesswork-demo/#features">Features</a>
+          <a href="/guesswork-demo/pricing">Pricing</a>
+          <a href="/guesswork-demo/article">Journal</a>
+        </nav>
+        <div class="top-actions">
+          <a class="link-quiet" href="/guesswork-demo/pricing">Sign in</a>
+          <a class="button small" href="/guesswork-demo/pricing">Start writing</a>
+        </div>
+      </div>
     </header>
     
     <main>
-  <h1>Page not found</h1>
-  <p class="lead">There is nothing at this address.</p>
-  <a class="button" href="/guesswork-demo/">Go home</a>
+  <section class="finished">
+    <div class="wrap narrow center">
+      <p class="eyebrow center"><span class="leaf" aria-hidden="true"></span>Page not found</p>
+      <h1>This note is <span class="hand">missing</span></h1>
+      <p class="lead">There is nothing at this address.</p>
+      <a class="button" href="/guesswork-demo/">Go home</a>
+    </div>
+  </section>
 </main>
 
-    <footer class="foot">A made-up website for trying a paywall on. Nothing here is for sale.</footer>
+    <footer class="foot">
+      <div class="wrap foot-grid">
+        <div class="foot-brand">
+          <a class="brand" href="/guesswork-demo/">
+            <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="8" /><path d="M9 23c0-8 5-13 14-14-1 9-6 14-14 14Zm0 0 8-8" /></svg>
+            <span class="brand-text"><strong>Fernleaf</strong><em>Notes</em></span>
+          </a>
+          <p>A quiet place to write things down and find them again.</p>
+        </div>
+        <div>
+          <h4>Product</h4>
+          <a href="/guesswork-demo/#features">Features</a>
+          <a href="/guesswork-demo/pricing">Pricing</a>
+          <a href="/guesswork-demo/#stories">Stories</a>
+        </div>
+        <div>
+          <h4>Company</h4>
+          <a href="/guesswork-demo/article">Journal</a>
+          <a href="/guesswork-demo/#about">About</a>
+          <a href="mailto:hello@fernleaf.example">Contact</a>
+        </div>
+        <div>
+          <h4>Help</h4>
+          <a href="/guesswork-demo/pricing#questions">Billing questions</a>
+          <a href="/guesswork-demo/pricing#questions">Cancel a plan</a>
+          <a href="mailto:hello@fernleaf.example">hello@fernleaf.example</a>
+        </div>
+      </div>
+      <div class="wrap foot-base">
+        <span>© 2026 Fernleaf Notes</span>
+        <span>Fernleaf is a made-up company. This site is a demonstration and nothing here is for sale.</span>
+      </div>
+    </footer>
   </body>
 </html>

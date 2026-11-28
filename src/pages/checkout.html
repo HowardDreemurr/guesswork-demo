@@ -1,12 +1,26 @@
 <main>
-  <h1>Checkout</h1>
-  <p class="lead">This stands in for your own checkout page.</p>
-  <div class="receipt">
-    <p class="small">You arrived at the checkout for</p>
-    <p class="plan" id="plan">a plan</p>
-    <p class="small">On a real site this is where the card form would be. Nothing is charged here.</p>
-    <a class="button" id="pay" href="{{BASE}}/thanks">Pretend to pay</a>
-  </div>
+  <section class="page-head">
+    <div class="wrap narrow">
+      <p class="eyebrow"><span class="leaf" aria-hidden="true"></span>Checkout</p>
+      <h1>Almost there</h1>
+      <p class="lead">This page stands in for a checkout. Nothing is charged here.</p>
+    </div>
+  </section>
+  <section class="section tight">
+    <div class="wrap narrow">
+      <div class="receipt">
+        <p class="fine">You are buying</p>
+        <p class="plan" id="plan">a plan</p>
+        <div class="fake-field"><span>Card number</span><i></i></div>
+        <div class="fake-row">
+          <div class="fake-field"><span>Expiry</span><i></i></div>
+          <div class="fake-field"><span>Security code</span><i></i></div>
+        </div>
+        <a class="button full" id="pay" href="{{BASE}}/thanks">Pay and finish</a>
+        <p class="fine center">A real site would take the card here.</p>
+      </div>
+    </div>
+  </section>
   <script>
     // ?plan=pro-monthly names the plan. ?then=thanks-pro picks the page shown after paying.
     (function () {
