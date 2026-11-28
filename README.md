@@ -6,7 +6,7 @@ It is a static site, served by GitHub Pages from `docs/`.
 
 ## Set it up
 
-1. In the Guesswork dashboard, add a site with the website `<your-github-name>.github.io`.
+1. In the Guesswork dashboard, add a site and give it any name, like `Fernleaf demo`.
 2. Open Install, copy the script line, and paste it into `snippet.html`, replacing what is there.
 3. Run `node build.mjs`, then commit and push. GitHub Pages serves `docs/` a minute later.
 
@@ -38,7 +38,7 @@ node build.mjs
 node serve.mjs
 ```
 
-Then open http://localhost:4200/guesswork-demo/. For a local run add a site with the website `localhost` and paste its line instead.
+Then open http://localhost:4200/guesswork-demo/. The same script line works there against a local Guesswork.
 
 ## Being a new visitor
 
